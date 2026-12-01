@@ -13,4 +13,4 @@ cd after  && dotnet run      # correct total: 2,990.25
 
 Requires the [.NET SDK](https://dotnet.microsoft.com/download).
 
-**Have an app that needs fixing?** Up to 3 bugs or one small feature, fixed price $350. [Email me](mailto:johanasgerpryds@gmail.com) · +45 30 25 35 93 · Kolding, Denmark
+**Har I et program, der skal rettes?** Op til 3 fejl eller 1 lille ny funktion, fast pris 2.500 kr. [Skriv til mig](mailto:johanasgerpryds@gmail.com) · 30 25 35 93 · Kolding
