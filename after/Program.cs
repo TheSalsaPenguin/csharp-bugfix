@@ -12,12 +12,14 @@ for (int i = 0; i < lines.Count; i++) // FIX 1: was "lines.Count - 1", which dro
     if (string.IsNullOrWhiteSpace(lines[i])) continue; // FIX 3: blank lines in exported files crashed the tool
 
     var parts = lines[i].Split(';');
-    if (parts.Length < 3)
+    if (parts.Length < 3
+        || !int.TryParse(parts[1], out var quantity)
+        || !decimal.TryParse(parts[2], NumberStyles.Number, CultureInfo.InvariantCulture, out var unitPrice))
     {
         Console.Error.WriteLine($"Skipping malformed line {i + 2}: \"{lines[i]}\"");
         continue;
     }
-    items.Add((parts[0], int.Parse(parts[1]), decimal.Parse(parts[2], CultureInfo.InvariantCulture)));
+    items.Add((parts[0], quantity, unitPrice));
 }
 
 int discountPercent = 10;
